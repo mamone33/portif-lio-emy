@@ -1,0 +1,83 @@
+/* Reference-led compositions: stacked cover, tabbed biography, film sheets,
+   office sleeve and contact archive. Shared by both palettes. */
+.archive-stage{padding:110px 5vw 48px;min-height:100svh;background:radial-gradient(ellipse at 50% 45%,#ffffff12,transparent 70%),var(--scene)}
+.parent-folder{width:min(880px,86vw);height:min(720px,77svh);min-height:450px}
+.parent-cover{inset:0;border-radius:0 0 18px 18px;background:transparent;box-shadow:none!important;overflow:visible}
+.parent-cover::before{inset:43% 0 0;border-radius:4px 22px 18px 18px;background:linear-gradient(100deg,#ffffff10,transparent 60%),var(--rose);box-shadow:0 -6px 12px #0002;z-index:2}
+.parent-tab{top:calc(43% - 35px);left:6%;z-index:3;width:32%;height:40px;font-size:12px;padding:11px 6px}
+.folder-back{inset:0;background:var(--rose-shadow);border-radius:24px 24px 18px 18px}
+.folder-back::before{display:none}
+.cover-layers{position:absolute;inset:0;pointer-events:none}
+.cover-layer{position:absolute;left:0;right:0;height:40%;border-radius:12px 12px 0 0;box-shadow:0 -3px 10px #0002;background:var(--rose)}
+.cover-layer i{position:absolute;top:-32px;right:8%;width:36%;height:36px;background:inherit;border-radius:25px 25px 0 0;font:12px 'Manrope',sans-serif;padding:10px}
+.layer-one{top:8%;background:var(--rose-shadow)}
+.layer-two{top:21%;background:var(--rose);filter:brightness(1.08)}
+.layer-two i{right:auto;left:5%}
+.layer-three{top:34%;background:var(--rose-shadow)}
+.cover-stamp{inset:53% 11% 12%;z-index:4;gap:4px;transform:rotate(-7deg);box-shadow:4px 8px 15px #0002}
+.cover-stamp strong{font-size:clamp(70px,9vw,122px);line-height:1.05}
+.cover-stamp small{font-size:10px}.cover-stamp>span{font-size:14px}
+.cover-note{z-index:5;bottom:3%;font-size:21px}
+.cover-clip{z-index:6;top:43%;right:35%;width:40px;height:90px;border-width:5px;transform:rotate(-7deg)}
+.cover-clip::after{content:'';position:absolute;bottom:-14px;left:-20px;width:72px;height:35px;border-radius:4px;background:linear-gradient(0deg,var(--rose-shadow),var(--rose));box-shadow:1px 5px 6px #0003}
+.archive-hint{margin-top:25px}.archive-glass{position:relative;height:42px;min-width:180px;margin-top:20px;pointer-events:none;color:var(--scene-ink);font:11px 'Manrope',sans-serif;text-align:center}
+.archive-glass span{font:11px 'Manrope',sans-serif;white-space:nowrap}
+[data-archive=open] .parent-cover{top:82%;height:18%;transform:rotateX(-12deg)}
+[data-archive=open] .cover-layers,[data-archive=open] .parent-cover::before,[data-archive=open] .parent-tab{display:none}
+[data-archive=open] .parent-cover{background:var(--rose);box-shadow:0 -8px 15px #0002!important}
+[data-archive=open] .cover-note{bottom:25%;right:8%}
+.subfolder-rack{inset:25px 15px 15px}
+.collection-page{padding-top:100px!important;padding-bottom:90px!important;overflow:clip;isolation:isolate;scroll-margin-top:0}
+.collection-page::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23808080' filter='url(%23n)' opacity='.4' d='M0 0h150v150H0z'/%3E%3C/svg%3E")}
+#sobre.collection-page{margin:0!important;padding:145px 8vw 100px!important;grid-template-columns:1.15fr .85fr;gap:5vw;background:var(--paper)!important;border-top:30px solid var(--wine);box-shadow:inset 0 18px 30px #0000000b}
+.document-tabs{position:absolute;top:0;left:0;right:0;height:50px;display:flex;gap:2%;padding:0 4%;background:var(--wine);z-index:2}
+.document-tabs span{flex:1;display:grid;place-items:center;border-radius:20px 20px 0 0;background:var(--paper);font:12px 'Manrope',sans-serif;color:var(--charcoal);opacity:.8}
+.document-tabs span:nth-child(2){opacity:1;transform:translateY(-9px);padding-top:9px}
+.bio-copy{position:relative;padding:30px 36px;background:var(--about);border-radius:2px;box-shadow:4px 7px 0 #00000008}
+.bio-copy .section-kicker{background:none;color:var(--charcoal);padding:0}
+.bio-copy h2{font-size:clamp(48px,5.1vw,76px)!important;line-height:1.05!important;margin-top:18px}
+.bio-copy p{font-size:14px!important;line-height:1.75!important}
+.service-pills{gap:7px;margin:22px 0 25px}.service-pills span{font-size:10px;padding:9px 13px}
+.portrait-placeholder{width:100%;max-width:370px;border:14px solid var(--rose);border-bottom:65px solid var(--rose);box-shadow:9px 13px 0 #00000015;transform:rotate(5deg);margin-top:60px}
+.portrait-placeholder::before{top:-60px;left:45%;width:40px;height:65px;border-radius:20px 20px 3px 3px;background:linear-gradient(100deg,var(--clip),var(--rose-shadow));box-shadow:3px 4px 5px #0002}
+#sobre .portrait-placeholder .bio-signature{font-size:32px;white-space:nowrap;color:var(--cover-ink)}
+.collage-object{position:absolute;pointer-events:none;z-index:3;mix-blend-mode:multiply}.collage-object img{width:100%;height:auto}
+.collage-heart{width:190px;right:10%;bottom:20px;rotate:-12deg}
+.collage-pin{width:95px;top:8px;left:45%;rotate:-10deg}
+.portfolio-signature{display:flex;justify-content:space-between;font:16px 'Manrope',sans-serif;border-bottom:1px solid #30282625;padding-bottom:20px;margin-bottom:35px}
+.portfolio-signature em{font:34px 'Great Vibes',cursive}
+#captacao .cat-header,#edicao .cat-header{border:0;margin-bottom:45px;padding:0}
+.collection-page .cat-title{font:clamp(50px,7vw,100px)/1 'Manrope',sans-serif;letter-spacing:-.07em;font-weight:700}
+#captacao .grid,#edicao .grid{max-width:1080px;margin:auto;gap:28px}
+.collection-page .card .phone-window{border-width:5px;box-shadow:2px 4px 0 #0005,8px 15px 25px #0002}
+.phone-window::after{inset:35% -60% -50%;background:repeating-linear-gradient(0deg,#ffffff20 0 2px,transparent 2px 30px);transform:rotate(-30deg);box-shadow:none}
+.phone-window .media-caption{bottom:24px;letter-spacing:.04em}
+.card:nth-child(even){padding-top:28px}
+.scroll-seam{display:flex;align-items:center;justify-content:space-between;margin:55px 0 -35px;padding:25px 0;border-top:1px solid #30282630;color:var(--charcoal);font:18px 'Cormorant Garamond',serif}
+.scroll-seam i{font:12px 'Manrope',sans-serif}
+#edicao.collection-page{border-top:24px solid var(--rose-shadow);box-shadow:0 -16px 30px #0002;padding-top:75px!important;background:var(--paper-light)!important}
+#edicao .portfolio-signature{color:var(--wine)}
+#valores.collection-page{padding:120px 8vw!important}
+.office-sheet{padding:70px 70px 70px 100px;max-width:1050px;min-height:740px;transform:rotate(-1deg);border:8px solid #ffffff55;outline:2px solid #ffffff50;outline-offset:5px}
+.office-sheet::after{content:'';position:absolute;z-index:-1;left:-25px;top:-30px;width:100%;height:100%;background:transparent;border-top:20px solid var(--backing);border-left:20px solid var(--backing);border-radius:30px 5px 12px 12px;pointer-events:none}
+.office-sheet h1{font-family:'Caveat Brush',cursive;width:55%;font-size:58px;font-weight:400;padding:24px;margin-top:45px}
+.office-placeholder{width:39%;margin-top:-130px;border-width:16px;border-bottom-width:45px;box-shadow:2px 8px 12px #0003}
+.office-sheet .price-note{margin-top:100px;max-width:580px}
+.office-sheet .price-note p{font:18px/1.7 'Manrope',sans-serif}
+.office-clip{right:18%;top:-70px;height:100px;width:55px}
+#contato.collection-page{padding:150px 8vw 110px 18vw!important;overflow:hidden}
+.contact-inner{border-radius:55px 5px 5px 55px;padding:90px 35px 75px;box-shadow:-20px -14px var(--paper),-40px -27px var(--backing),0 20px 35px #0004}
+.contact-inner::after{content:'';position:absolute;left:-65px;top:10%;width:60px;height:80%;background:var(--paper-light);transform:rotate(5deg);box-shadow:-15px 6px var(--paper);z-index:-1}
+.contact-paper{margin-left:5%;margin-bottom:-15px;transform:rotate(-14deg);padding:25px 35px 45px}
+.contact-inner h2{font-family:'Great Vibes',cursive;font-weight:400;line-height:1.1!important;font-size:clamp(80px,10vw,135px)!important}
+.contact-inner h2 em{font:inherit;color:var(--contact-text)}
+.contact-inner .btn-wa{box-shadow:none;border:0;border-radius:2px;font-size:13px}
+.contact-inner .btn-ig{box-shadow:none;border:1px solid var(--contact-text);background:transparent;color:var(--contact-text);font-size:13px}
+@media(max-width:700px){
+ .archive-stage{padding-top:135px}.parent-folder{width:90vw;height:65svh;min-height:420px}.cover-layer i{font-size:9px}.cover-stamp{inset:53% 8% 14%}.cover-stamp strong{font-size:70px}.cover-stamp small{font-size:8px}.cover-clip{width:25px;height:60px;top:43%}.cover-clip::after{width:50px;left:-15px;height:25px}.cover-note{font-size:16px;bottom:4%}.parent-tab{font-size:9px}.archive-glass{margin-top:12px}
+ #sobre.collection-page{padding:100px 20px 120px!important;gap:35px;border-top-width:65px}.document-tabs{height:45px}.document-tabs span{font-size:9px}.portrait-placeholder{width:65%;margin-top:30px;border-width:9px;border-bottom-width:50px}.portrait-placeholder::before{top:-43px;height:45px;width:30px}.bio-copy{padding:24px 19px}.bio-copy h2{font-size:46px!important}.collage-heart{width:100px;bottom:10px;right:10%}
+ .portfolio-signature{font-size:12px;gap:15px;align-items:center}.portfolio-signature em{font-size:25px;max-width:140px;text-align:right}.collection-page .cat-title{font-size:60px}.card:nth-child(even){padding-top:0}#captacao .grid,#edicao .grid{gap:20px 14px}.scroll-seam{font-size:16px;gap:10px}.scroll-seam i{font-size:10px}
+ #valores.collection-page{padding:95px 20px!important}.office-sheet{padding:45px 20px 45px 30px;min-height:0;border-width:4px}.office-sheet h1{width:100%;font-size:40px;padding:20px 14px}.office-placeholder{width:85%;margin:45px auto 0;float:none;border-width:10px;border-bottom-width:32px}.office-sheet .price-note{margin-top:60px}.office-sheet .price-note p{font-size:15px}.collage-pin{width:65px;left:25%}.office-clip{right:5%;top:-50px;height:70px;width:40px}
+ #contato.collection-page{padding:120px 20px 90px 42px!important}.contact-inner{padding:70px 18px 35px;border-radius:30px 4px 4px 30px;box-shadow:-12px -10px var(--paper),-22px -20px var(--backing),0 20px 35px #0004}.contact-inner::after{left:-24px;width:25px}.contact-inner h2{font-size:67px!important}.contact-inner p{font-size:14px}.contact-paper{width:170px;margin-left:0}.contact-inner .contact-btns{gap:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}

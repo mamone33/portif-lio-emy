@@ -1,0 +1,19 @@
+html{scroll-padding-top:100px}section[id]{scroll-margin-top:100px}
+:focus-visible{outline:3px solid var(--cornflower-deep);outline-offset:6px}
+.skip-link{position:fixed;top:-80px;left:20px;z-index:200;background:var(--latte);padding:12px}.skip-link:focus{top:12px}
+.folder{margin:70px 0 35px;padding:30px;border:1px solid var(--sangria-deep);border-radius:0 14px 14px;background:var(--sangria);position:relative;box-shadow:0 18px 35px #1a0a0a22;perspective:1200px}
+.folder::before{content:'';position:absolute;top:-25px;left:-1px;width:38%;height:26px;border-radius:12px 20px 0 0;background:inherit;border:1px solid var(--sangria-deep);border-bottom:0}
+.folder:nth-of-type(even){background:var(--cornflower)}
+.folder-toggle{width:100%;padding:26px 24px;border:0;border-radius:3px;background:var(--latte);color:var(--ink);text-align:left;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;font:inherit;box-shadow:0 7px 0 #0002;transform-origin:bottom;transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.folder-toggle strong{font:clamp(28px,4vw,50px) 'DM Serif Display',serif}.folder-toggle span{font-size:12px;max-width:100px}
+.folder.is-open .folder-toggle{transform:rotateX(12deg);margin-bottom:30px}
+.folder .grid{padding:18px 0 8px}.folder .grid[hidden]{display:none}
+.folder .card{border:0;box-shadow:3px 8px 12px #0003;padding:9px;transition:transform .3s}
+.folder .card:hover{transform:translateY(-5px) rotate(-1deg)}
+.folder .thumb{border:0}.folder .card-info{padding:18px 8px}.folder .grid{animation:unfile .5s ease both}
+@keyframes unfile{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.camera-stage{translate:0 var(--parallax,0px)}.about-photo{translate:0 var(--parallax,0px)}
+.folder::before{translate:0 var(--tab-shift,0px)}
+.about-photo{width:100%}.camera-float{max-width:100%}
+@media(max-width:600px){.folder{padding:14px}.folder-toggle{padding:20px 14px}.folder .grid{grid-template-columns:1fr}.nav-logo{max-width:100px}.camera-stage{min-height:330px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.camera-stage,.about-photo{translate:none}.folder.is-open .folder-toggle{transform:none}}

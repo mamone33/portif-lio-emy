@@ -1,0 +1,84 @@
+/* Two complete art directions; the same paper compositions and interactions. */
+:root{
+ --scene:#f6f0e6;--scene-ink:#51333f;--paper:#f6f0e6;--paper-light:#fffaf0;
+ --rose:#d69db5;--rose-shadow:#b87b96;--wine:#692a30;--charcoal:#302826;
+ --cover-ink:#492b39;--metal:#d4d1c9;--about:#d3e4ef;
+ --portrait-a:#a9c3d4;--portrait-b:#c8dbe7;--silhouette:#93afc0;--portrait-label:#304754;
+ --clip:#cf9bb1;--capture-a:#b6cfdf;--capture-b:#d3e4ef;--capture-c:#8eafc5;
+ --edit-a:#c18ca5;--edit-b:#ebc9d8;--edit-c:#b87b96;
+ --office:#b28682;--backing:#dbc999;--photo:#d3e4ef;--tape:#e5dac9b5;
+ --contact-a:#a9c5d8;--contact-b:#8daec8;--contact-text:#f6f0e6;--contact-accent:#e3bdcb;
+ --folder-one:#d3e4ef;--folder-two:#a45871;--folder-three:#f5eee4;--folder-four:#303b49;--folder-five:#d69db5;
+ --folder-light:#fff6ec;--folder-dark:#302826;--focus:#9d5873;
+}
+:root[data-theme=gold]{
+ --scene:#101010;--scene-ink:#f3e6cc;--paper:#f3e6cc;--paper-light:#fcf4e3;
+ --rose:#4a0d18;--rose-shadow:#741e31;--wine:#4a0d18;--charcoal:#242020;
+ --cover-ink:#f3e6cc;--metal:#c5a15a;--about:#f3e6cc;
+ --portrait-a:#b5a58c;--portrait-b:#e4d6ba;--silhouette:#7c6b56;--portrait-label:#fcf4e3;
+ --clip:#c5a15a;--capture-a:#302a26;--capture-b:#5e4036;--capture-c:#741e31;
+ --edit-a:#4a0d18;--edit-b:#741e31;--edit-c:#322326;
+ --office:#242020;--backing:#741e31;--photo:#d5c4a4;--tape:#c5a15a80;
+ --contact-a:#242020;--contact-b:#101010;--contact-text:#f3e6cc;--contact-accent:#c5a15a;
+ --folder-one:#741e31;--folder-two:#33272a;--folder-three:#f3e6cc;--folder-four:#4a0d18;--folder-five:#41382a;
+ --folder-light:#f3e6cc;--folder-dark:#f3e6cc;--focus:#c5a15a;
+}
+body{background:var(--scene);color:var(--charcoal)}
+.archive-stage{background:radial-gradient(ellipse at 50% 35%,#ffffff09,transparent 65%),var(--scene)}
+.archive-brand,.archive-hint{color:var(--scene-ink)}
+.archive-brand{padding-right:270px}
+.parent-cover,.parent-tab{color:var(--cover-ink)}
+.cover-note{color:var(--cover-ink)}
+.cover-stamp{color:var(--charcoal)}
+.cover-clip,.contact-inner::before{border-color:var(--metal)}
+.subfolder:nth-child(1){--material:var(--folder-one);--letter:var(--folder-dark)}
+.subfolder:nth-child(2){--material:var(--folder-two);--letter:var(--folder-light)}
+.subfolder:nth-child(3){--material:var(--folder-three);--letter:var(--charcoal)}
+.subfolder:nth-child(4){--material:var(--folder-four);--letter:var(--folder-light)}
+.subfolder:nth-child(5){--material:var(--folder-five);--letter:var(--folder-dark)}
+.collection-page{background-color:var(--paper)!important;color:var(--charcoal)}
+#sobre.collection-page{background:var(--about)!important;padding-top:95px!important}
+.bio-copy h2{color:var(--charcoal)!important}
+.portrait-placeholder{background:linear-gradient(135deg,var(--portrait-a),var(--portrait-b));box-shadow:10px 15px 0 var(--rose-shadow)}
+.portrait-head,.portrait-body{background:var(--silhouette)}
+.portrait-placeholder::before{background:var(--clip)}
+.portrait-placeholder small{color:var(--portrait-label)}
+.service-pills span{background:var(--charcoal);color:var(--paper)}
+.section-kicker{background:var(--charcoal);color:var(--paper)}
+.collection-page .card .phone-window{background:linear-gradient(155deg,var(--capture-a),var(--capture-b) 50%,var(--capture-c))!important;border-color:var(--charcoal)}
+#edicao .card .phone-window{background:linear-gradient(155deg,var(--edit-a),var(--edit-b) 50%,var(--edit-c))!important}
+.phone-window .play-icon{background:var(--paper)}
+.office-sheet{background-color:var(--paper);box-shadow:-22px 18px var(--backing),8px 20px 35px #0003}
+#valores{background:var(--office)!important}
+.office-sheet::before{background:radial-gradient(ellipse at center,var(--office) 0 6px,transparent 7px) center/25px 65px repeat-y}
+.office-sheet h1{background:var(--paper-light)}
+.office-clip{border-color:var(--metal)}
+.office-placeholder{background:var(--photo);border-color:var(--paper-light)}
+.office-placeholder::before{background:var(--tape)}
+.price-note h2{color:var(--charcoal)}
+#contato{background-color:var(--contact-b)!important;background-image:repeating-linear-gradient(0deg,transparent 0 149px,#ffffff12 150px,#ffffff06 153px,transparent 158px),linear-gradient(110deg,var(--contact-a),var(--contact-b))}
+.contact-inner{background-color:var(--wine);color:var(--contact-text);box-shadow:-13px -12px 0 var(--paper),-27px -22px 0 var(--backing),9px 20px 35px #0004}
+.contact-inner h2{color:var(--contact-text)}
+.contact-inner h2 em{color:var(--contact-accent)}
+.contact-paper{background:var(--paper);color:var(--charcoal);box-shadow:7px 8px var(--backing)}
+.btn-wa{background:var(--contact-accent);color:var(--charcoal)}
+.btn-ig{background:var(--paper);color:var(--charcoal)}
+.folder-holder{color:var(--paper);border:1px solid var(--metal)}
+.theme-control{position:fixed;right:22px;top:16px;z-index:200;display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #ffffff70;border-radius:24px;background:#f6f0e6ed;color:#302826;box-shadow:0 5px 22px #0002;font:11px 'Manrope',sans-serif;backdrop-filter:blur(12px)}
+.theme-control select{max-width:195px;border:0;background:transparent;color:inherit;font:inherit;min-height:30px;cursor:pointer}
+.theme-control option{background:#f6f0e6;color:#302826}
+:focus-visible{outline-color:var(--focus)}
+[data-theme=gold] .theme-control{background:#242020ed;color:#f3e6cc;border-color:#c5a15a80}
+[data-theme=gold] .parent-cover{box-shadow:inset 1px 1px #c5a15a60,0 -4px 9px #0004}
+[data-theme=gold] .media-caption{color:#f3e6cc}
+[data-theme=gold] #valores>.page-turn,[data-theme=gold] #contato>.page-turn{color:#f3e6cc}
+[data-theme=gold] #sobre.collection-page{box-shadow:inset 12px 0 #741e31}
+@media(max-width:700px){
+ .theme-control{right:12px;top:12px;padding:4px 10px;font-size:10px;gap:5px}.theme-control select{max-width:170px}
+ .archive-brand{top:68px;padding-right:0}.archive-stage{padding-top:130px}
+ #sobre.collection-page{padding-top:90px!important}
+ #sobre .portrait-placeholder .bio-signature{font-size:26px;white-space:nowrap;padding-top:12px}
+ .folder-holder{top:18px;bottom:auto;left:12px;width:84px;height:34px;border-radius:4px 8px 8px 4px}
+ .folder-holder span{font-size:22px}.folder-holder small{display:none}
+ .office-sheet::before{background-size:20px 65px}
+}

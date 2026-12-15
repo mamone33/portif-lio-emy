@@ -1,0 +1,43 @@
+/* The six office folders are both the cover and the way through the portfolio. */
+body{background:#58262f}
+.collection{display:flex!important;position:relative;height:100svh;min-height:100svh;padding:0;background:#58262f;overflow:hidden}
+.collection[hidden]{display:none!important}
+.file-rack{width:100%;height:100%;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))!important;transform-origin:center bottom;transition:transform .5s}
+.file-spine:nth-child(1){--paper:#58262f;--letter:#f5eee4}
+.file-spine:nth-child(2){--paper:#d3e4ef;--letter:#302826}
+.file-spine:nth-child(3){--paper:#a45871;--letter:#fff6ec}
+.file-spine:nth-child(4){--paper:#f5eee4;--letter:#58262f}
+.file-spine:nth-child(5){--paper:#303b49;--letter:#f5eee4}
+.file-spine:nth-child(6){--paper:#d69db5;--letter:#382029}
+.file-spine{border-radius:0 34px 34px 0;box-shadow:10px 0 24px #160c2855,inset -2px 0 #fff4;transition:transform .6s cubic-bezier(.16,1,.3,1),filter .4s}
+.file-spine:hover,.file-spine:focus-visible{transform:translate3d(0,-18px,55px) rotateY(-7deg);z-index:20}
+.file-spine::after{content:'';position:absolute;inset:3% 18% 4% 80%;background:repeating-linear-gradient(90deg,#fff7 0 1px,#0001 1px 3px);border-radius:2px;opacity:.35;pointer-events:none}
+.file-title{font-family:'Great Vibes','Cormorant Garamond',cursive;font-size:clamp(40px,6vw,94px);font-weight:400;letter-spacing:0;left:15%;bottom:8vh;max-height:78vh}
+.file-number{opacity:.65}.file-tab{font-size:12px;padding:24px 10px;box-shadow:7px 2px 12px #190b2938}
+.organizer-hint{position:absolute;bottom:12px;left:0;right:0;text-align:center;z-index:35;pointer-events:none;font:11px 'Manrope',sans-serif;color:#fff;background:#58262fe8;width:max-content;max-width:90%;padding:8px 15px;margin:0 auto;border-radius:20px}
+.collection-back,.section-navigation{display:none!important}
+.collection.is-docked{position:fixed;z-index:180;left:18px;bottom:16px;width:228px;height:86px;min-height:0;overflow:visible;background:none;filter:drop-shadow(0 8px 12px #0003);border-radius:5px;transition:width .4s,height .4s}
+.is-docked .file-rack{perspective:700px;transform:none!important}
+.is-docked .file-spine{margin-right:-4px;border-radius:4px 8px 8px 2px;box-shadow:3px 0 5px #0004}
+.is-docked .file-spine:last-child{margin:0}
+.is-docked .file-number{display:none}
+.is-docked .file-title{font:10px 'Manrope',sans-serif;left:23%;bottom:5px;max-height:none;writing-mode:vertical-rl;rotate:180deg;letter-spacing:0}
+.is-docked .file-tab{display:none}
+.is-docked .file-spine.selected{transform:translateY(-12px);box-shadow:3px 0 5px #0004,inset 0 2px #fff8}
+.is-docked .file-spine:hover{transform:translateY(-19px) rotateY(-7deg)}
+.is-docked .organizer-hint{display:none}
+.collection-page{padding-bottom:135px!important}
+#hero.collection-page{justify-content:center;gap:50px;padding:35px 6vw 140px!important;background:#d3e4ef!important}
+.presentation-meta{position:absolute;top:30px;left:6vw;width:88%;text-transform:none;letter-spacing:0}
+.presentation-folder{position:relative;width:min(900px,85vw);min-height:460px;height:65svh;max-height:650px;margin-top:40px;border-radius:12px 36px 36px 10px;background:#793640;box-shadow:16px 24px 35px #30282635,inset 2px 2px #ffffff30;transform:rotate(-2deg);isolation:isolate}
+.presentation-folder::before{content:'';position:absolute;top:-30px;left:0;width:36%;height:65px;background:#793640;border-radius:20px 30px 0 0;z-index:-1}
+.folder-label{position:absolute;top:-15px;left:30px;font:11px 'Manrope',sans-serif;color:#f5eee4}
+.presentation-sheet{position:absolute;inset:8% 8% 17% 8%;background:#f5eee4;box-shadow:6px 8px #dac9b2;transform:rotate(3deg);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px}
+.presentation-sheet::before{content:'';position:absolute;inset:12px;border:1px solid #79364030;pointer-events:none}
+.presentation-sheet small{font:12px 'Manrope',sans-serif}.presentation-sheet h1{font:clamp(72px,10vw,145px)/1.3 'Great Vibes','Cormorant Garamond',cursive!important;color:#58262f!important;letter-spacing:0!important;margin:12px 0!important}.presentation-sheet p{font:16px 'Manrope',sans-serif;letter-spacing:.05em}
+.folder-inscription{position:absolute;bottom:6%;right:7%;color:#f5eee4;font:italic 24px 'Cormorant Garamond',serif}
+.metal-clip{position:absolute;right:15%;top:-10px;width:24px;height:100px;border:4px double #c8c5c0;border-radius:16px;transform:rotate(-12deg);box-shadow:2px 2px 3px #0004}
+.bio-copy h2 em,.contact-inner h2 em{font-family:'Great Vibes','Cormorant Garamond',cursive;font-weight:400}
+.collection-page .cat-title{color:#58262f}.collection-page .cat-header{border-bottom:1px solid #79364030;padding-bottom:20px}
+@media(max-width:700px){.file-title{font-size:clamp(29px,8vw,45px);left:17%}.file-tab{font-size:9px;padding:16px 4px}.file-spine{border-radius:0 18px 18px 0}.collection.is-docked{width:192px;height:75px;left:12px;bottom:12px}.is-docked .file-title{font-size:9px}.presentation-folder{width:88vw;min-height:380px;height:60svh;max-height:520px}.presentation-sheet{inset:8% 7% 20%}.presentation-sheet h1{font-size:76px!important}.presentation-sheet small{font-size:10px}.folder-inscription{font-size:20px}.presentation-meta{font-size:10px}.organizer-hint{font-size:10px}.file-spine:hover{transform:translate3d(0,-10px,15px)}}
+@media(prefers-reduced-motion:reduce){.file-rack,.file-spine{transform:none!important;transition:none!important}}

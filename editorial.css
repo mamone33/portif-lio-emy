@@ -1,0 +1,27 @@
+/* Edge-to-edge file organizer. All five supplied palette colors are materials. */
+body{background:#F1D3DF;background-image:none}
+.collection{padding:0;min-height:100svh;height:100svh;background:none;overflow:hidden}
+.file-rack{width:100%;height:100%;min-height:0;max-height:none;transform:none!important;filter:none;perspective:1800px}
+.file-rack::after{display:none}
+.file-spine{--paper:#F1D3DF;--letter:#420D19;flex:1;margin:0 -20px 0 0;border-radius:0 24px 24px 0;transform:none;background:var(--paper)!important;color:var(--letter);box-shadow:8px 0 18px #2f020c50,inset -1px 0 #fff2;overflow:visible}
+.file-spine:nth-child(1){--paper:#420D19;--letter:#F1D3DF;flex:1.2}
+.file-spine:nth-child(2){--paper:#F6BAD6;--letter:#2F020C}
+.file-spine:nth-child(3){--paper:#741E31;--letter:#F1D3DF}
+.file-spine:nth-child(4){--paper:#F1D3DF;--letter:#420D19}
+.file-spine:nth-child(5){--paper:#2F020C;--letter:#F6BAD6}
+.file-spine:nth-child(6){--paper:#F6BAD6;--letter:#2F020C;margin:0;border-radius:0}
+.file-spine::before{inset:0;z-index:-1;border:0;background:repeating-linear-gradient(0deg,transparent 0 3px,#ffffff06 3px 4px),linear-gradient(90deg,#ffffff08,transparent 65%,#00000010);pointer-events:none}
+.file-spine:hover,.file-spine:focus-visible{transform:translateZ(30px);translate:none;filter:brightness(1.07)}
+.file-spine:focus-visible{outline:2px solid var(--letter);outline-offset:-7px}
+.file-title{font-family:'Cormorant Garamond','DM Serif Display',serif;font-weight:500;font-style:italic;font-size:clamp(34px,6.1vw,96px);letter-spacing:-.055em;line-height:.95;left:16%;bottom:6vh;max-height:85vh}
+.file-number{font:500 11px 'Manrope',sans-serif;letter-spacing:.16em;top:28px;left:22px;opacity:.8}
+.file-tab{background:var(--paper);color:var(--letter);border:0;box-shadow:5px 0 9px #2f020c30;top:calc(9vh + var(--i)*7vh);padding:22px 9px;font-size:12px;letter-spacing:.02em}
+.file-tab::before{background:transparent;border:1px solid currentColor;opacity:.15;border-radius:2px}
+.collection-page h1,.collection-page h2,.collection-page .section-title,.collection-page .cat-title{font-family:'Cormorant Garamond','DM Serif Display',serif;font-weight:500;letter-spacing:-.045em}
+.collection-page.hero h1{font-size:clamp(72px,12vw,175px);font-style:italic;line-height:.9;color:#420D19}
+.hero h1 .script{font-family:'Cormorant Garamond',serif;font-size:.29em;line-height:1.15;letter-spacing:-.025em}
+.collection-page.about h2,.collection-page .cat-title{font-size:clamp(46px,7vw,95px);line-height:1}
+.collection-page p{line-height:1.75}.collection-page .card-info h3{font-family:'Cormorant Garamond',serif;font-size:29px;line-height:1.1;font-weight:600}.collection-page .tag,.collection-page .btn{box-shadow:none;border-width:1px}.collection-page .signature{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:38px}
+.folder-flight span{color:inherit;font-family:'Cormorant Garamond',serif;font-style:italic}
+@media(max-width:700px){.collection{padding:0;height:100svh}.file-rack{width:100%;height:100%;min-height:0}.file-spine{margin-right:-8px;border-radius:0 14px 14px 0}.file-spine:last-child{margin:0}.file-title{font-size:clamp(27px,7.3vw,48px);left:18%;bottom:5vh;max-height:80vh}.file-number{left:10px;top:20px;font-size:9px}.file-tab{right:-7px;top:calc(8vh + var(--i)*6vh);padding:14px 4px;font-size:9px}.file-spine:hover,.file-spine:focus-visible{transform:translateZ(12px)}.collection-page.hero h1{font-size:clamp(65px,18vw,110px)}}
+.file-spine:last-child .file-tab{right:0;border-radius:14px 0 0 14px;box-shadow:-4px 0 9px #2f020c20}
